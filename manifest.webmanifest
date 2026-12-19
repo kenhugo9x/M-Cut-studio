@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "M-Cut Studio - Dựng video theo nhạc",
+ "short_name": "M-Cut Studio",
+ "description": "Dựng video theo nhịp nhạc: cắt cảnh tự động, blend màu, hiệu ứng, xuất MP4.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0e1014",
+ "theme_color": "#0e1014",
+ "lang": "vi",
+ "categories": [
+  "multimedia",
+  "video",
+  "photo"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

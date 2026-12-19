@@ -1,0 +1,29 @@
+BEAT STUDIO - CÀI NHƯ MỘT APP (PWA)
+
+PWA chỉ cài được khi trang chạy qua https (mở file từ máy thì không cài được).
+Cách miễn phí, dễ nhất: GitHub Pages.
+
+1) Tạo tài khoản github.com, bấm New repository, đặt tên beat-studio, chọn Public.
+2) Bấm "uploading an existing file", kéo thả TẤT CẢ file và thư mục trong gói này:
+   index.html, sw.js, manifest.webmanifest, thư mục icons.
+   Bấm Commit changes.
+3) Vào Settings > Pages > Branch: main, thư mục / (root) > Save.
+4) Sau 1-2 phút có địa chỉ dạng https://TENBAN.github.io/beat-studio/
+5) Mở địa chỉ đó:
+   - Chrome Android: hiện nút "📲 Cài app" trong app (hoặc menu ⋮ > Cài đặt ứng dụng / Thêm vào màn hình chính).
+   - Safari iPhone/iPad: nút Chia sẻ > Thêm vào Màn hình chính.
+   - Chrome/Edge máy tính: biểu tượng cài đặt ở thanh địa chỉ.
+
+Cập nhật app sau này: thay file index.html trên GitHub và đổi VER trong sw.js
+(ví dụ bs-v1 thành bs-v2) để máy người dùng nhận bản mới.
+
+Kho hiệu ứng online: đặt các file trong Kho-hieu-ung-mau.zip vào một thư mục khác
+trên cùng GitHub (ví dụ /store/), rồi dán địa chỉ .../store/index.json vào app.
+
+
+=== CÁCH PHÁT HÀNH BẢN CẬP NHẬT ===
+Mỗi lần sửa app, làm đúng 3 việc rồi tải lại thư mục lên chỗ đặt app:
+1. index.html: đổi APP_VER (và APP_DATE, thêm dòng mới vào CHANGELOG).
+2. version.json: đổi "version" cùng số với APP_VER, ghi "notes" là các dòng thay đổi.
+3. sw.js: tăng số trong VER (ví dụ bs-v7 thành bs-v8).
+Người dùng sẽ thấy thanh "Có bản mới" và bấm "Cập nhật ngay"; hoặc vào số phiên bản ở đầu app, bấm "Kiểm tra cập nhật".
